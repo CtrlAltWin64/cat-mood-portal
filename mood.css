@@ -1,0 +1,63 @@
+/* mood.css - page specific tweaks to match home layout */
+:root{
+  --mood-hero-width: 420px; /* match your index hero width */
+}
+
+/* ensure wrap uses same look but allow slightly wider on mood page */
+.wrap {
+  max-width: 980px; /* keep same size as index */
+}
+
+/* hero area specific styling */
+.mood-hero {
+  align-items: center;
+  justify-content: center;
+}
+
+/* media card (white rounded box like index hero image) */
+.media-card{
+  background: white;
+  width: 100%;
+  max-width: calc(var(--mood-hero-width) - 20px);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 12px 30px rgba(30,30,50,0.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* image/video inside media card */
+.media-card img,
+.media-card video{
+  width:100%;
+  height:auto;
+  max-width: 320px;
+  border-radius:12px;
+  display:block;
+  object-fit:cover;
+}
+
+/* caption styling (under hero) */
+#caption{
+  margin-top:8px;
+  color:var(--muted);
+  font-weight:600;
+  text-align:center;
+}
+
+/* slightly larger h1 on mood page to match home */
+.left-inner h1{
+  font-size:34px;
+  margin:0;
+}
+
+/* keep CTA spacing consistent */
+.cta .sm { text-decoration:none; }
+
+/* responsive: stack like index on small screens */
+@media (max-width:880px){
+  .wrap{ grid-template-columns: 1fr; padding:22px; }
+  .media-card { max-width: 420px; margin: 0 auto; }
+  .left-inner { align-items:center; text-align:center; }
+}

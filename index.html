@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cat Mood Portal 😺✨</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="left">
+      <div class="left-inner">
+        <h1>Welcome to the Cat Mood Portal 😺
+
+        </h1>
+        <p>Feeling weird today? Pick a mood and we’ll reveal your inner meme cat. Click below to enter the mood room — naps, chaos, drama and all included. 🐾</p>
+
+        <div class="cta">
+          <button class="btn" id="enterBtn">Reveal My Cat Mood 😼</button>
+          <a class="sm" href="about.html">About the Mood Portal</a>
+          <a class="sm" href="contact.html">Contact the Paw Manager</a>
+        </div>
+
+        <div style="margin-top:18px;">
+          <nav>
+            <a href="index.html">Home</a> •
+            <a href="mood.html">Mood</a> •
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <aside class="hero">
+      <video autoplay loop muted playsinline>
+            <source src="spin_cat.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+      </video>
+
+      <div class="paw-row">
+        <div class="paw">🐾</div>
+        <div class="paw">😽</div>
+        <div class="paw">😹</div>
+      </div>
+      <small class="tip">Tip: click "Reveal My Cat Mood" for a randomized meme experience.</small>
+    </aside>
+
+    <footer>Made with ❤️ by Anu — The Official Cat Mood Portal</footer>
+  </main>
+
+  <script>
+    document.getElementById('enterBtn').addEventListener('click', () => {
+      const btn = document.getElementById('enterBtn');
+      btn.textContent = 'Entering the Mood Room... 🐾';
+      btn.disabled = true;
+      setTimeout(() => { location.href = 'mood.html'; }, 700);
+    });
+  </script>
+  <script src="main.js"></script>
+
+</body>
+</html>
+

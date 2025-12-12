@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Cat Mood Portal</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .left-inner h1{
+      font-size:34px;
+      margin-bottom:6px;
+    }
+    .lead{
+      color:var(--muted);
+      margin-top:6px;
+      margin-bottom:14px;
+      font-weight:500;
+    }
+    .left-inner h3{
+      margin:14px 0 6px 0;
+      font-size:18px;
+    }
+    .left-inner ul{
+      margin:8px 0 14px 20px;
+      color:var(--muted);
+      line-height:1.5;
+    }
+    .hero img,
+    .hero video{
+        max-width:360px;
+        width:100%;
+        height:auto;
+        border-radius:14px;
+        box-shadow:0 12px 30px rgba(30,30,50,0.08);
+        display:block;
+    }
+
+    @media (max-width:880px){
+      .left-inner{
+        text-align:center;
+        align-items:center;
+      }
+      .hero img{
+        margin:0 auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+
+    <section class="left">
+      <div class="left-inner">
+
+        <h1>About the Cat Mood Portal 😺</h1>
+        <p class="lead">A cozy little site where moods turn into meme-cat energy. Built with chaos, naps, and pure Anu-core vibes. 🐾</p>
+
+        <h3>🌟 What is this?</h3>
+        <p>This portal translates your feelings into random cat videos — sleepy, chaotic, expressive, dramatic… whatever energy you’re radiating today.</p>
+
+        <h3>⚙️ How does it work?</h3>
+        <ul>
+          <li>Click <strong>Reveal Mood</strong> to get a random cat vibe.</li>
+          <li>Every mood is silly, wholesome, or dramatic.</li>
+          <li>You can save moods locally using the Paw Manager.</li>
+        </ul>
+
+        <h3>💖 Credits</h3>
+        <p>Made with love by Anu. Powered entirely by meme cats and questionable life choices.</p>
+
+        <div class="cta" style="margin-top:12px;">
+          <a class="btn" href="index.html">Home</a>
+          <a class="sm" href="mood.html">Mood</a>
+          <a class="sm" href="contact.html">Contact</a>
+        </div>
+
+        <footer style="margin-top:18px; color:var(--muted); font-size:13px;">
+          © Cat Mood Portal — Made by Anu 🐱💗
+        </footer>
+
+      </div>
+    </section>
+
+    <aside class="hero">
+      <video autoplay loop muted playsinline>
+            <source src="dance_cat.mp4" type="video/mp4">
+        </video>
+
+      <div class="paw-row">
+        <div class="paw">🐾</div>
+        <div class="paw">😽</div>
+        <div class="paw">😹</div>
+      </div>
+      <small class="tip">Tip: Cats judge silently but lovingly. ✨</small>
+    </aside>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Cat Mood Portal</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .left-inner h1{
+      font-size:34px;
+      margin-bottom:8px;
+    }
+
+    .contact-text{
+      color:var(--muted);
+      margin-bottom:14px;
+      font-weight:500;
+    }
+
+    form{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+      margin-top:10px;
+      width:100%;
+      max-width:300px;
+    }
+
+    input, textarea{
+      padding:10px 12px;
+      border:1px solid #ddd;
+      border-radius:10px;
+      font-size:15px;
+      font-family:'Poppins', sans-serif;
+      outline:none;
+    }
+
+    textarea{
+      resize:none;
+      height:110px;
+    }
+
+    .submit-btn{
+      background:linear-gradient(90deg,#ff9fc3,#ff7fb1);
+      border:none;
+      padding:12px 18px;
+      border-radius:12px;
+      color:white;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.2s ease;
+    }
+
+    .submit-btn:active{
+      transform:scale(0.97);
+    }
+
+    .hero video, .hero img{
+      max-width:360px;
+      width:100%;
+      border-radius:14px;
+      box-shadow:0 12px 30px rgba(30,30,50,0.08);
+    }
+
+    @media (max-width:880px){
+      .left-inner{
+        text-align:center;
+        align-items:center;
+      }
+      form{
+        margin-left:auto;
+        margin-right:auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+      
+    <section class="left">
+      <div class="left-inner">
+
+        <h1>Contact the Paw Manager 🐾</h1>
+        <p class="contact-text">Have a complaint? A suggestion? Want cuddles?  
+        Our official Paw Manager will get back to you (depending on nap schedule). 😼✨</p>
+
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="email" id="email" placeholder="Your Email" required>
+          <textarea id="message" placeholder="Your Message"></textarea>
+          <button class="submit-btn" type="submit">Send Message 💌</button>
+        </form>
+
+        <div class="cta" style="margin-top:12px;">
+          <a class="sm" href="index.html">Home</a>
+          <a class="sm" href="mood.html">Mood</a>
+          <a class="sm" href="about.html">About</a>
+        </div>
+
+        <footer style="margin-top:18px; color:var(--muted); font-size:13px;">
+          © Paw Manager Contact Desk 😽
+        </footer>
+
+      </div>
+    </section>
+
+    <aside class="hero">
+      <video autoplay loop muted playsinline>
+        <source src="phone_cat.mp4" type="video/mp4">
+      </video>
+
+      <div class="paw-row">
+        <div class="paw">🐾</div>
+        <div class="paw">😽</div>
+        <div class="paw">😹</div>
+      </div>
+
+      <small class="tip">Tip: Paw Manager responds faster with treats. 🍗😼</small>
+    </aside>
+
+  </main>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("Your message has been delivered to the Paw Manager 🐾");
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

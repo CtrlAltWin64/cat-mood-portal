@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cat Mood Reveal 😼 — Cat Mood Portal</title>
+  <!-- reuse your main site styles for consistent look -->
+  <link rel="stylesheet" href="style.css">
+  <!-- small page-specific tweaks -->
+  <link rel="stylesheet" href="mood.css">
+</head>
+<body>
+  <main class="wrap">
+    <!-- left column (text/info) -->
+    <section class="left">
+      <div class="left-inner">
+        <h1>Your Cat Mood Today</h1>
+        <p id="moodDesc">Click the button to reveal your meme-cat vibe. 🐾</p>
+
+        <div class="cta">
+          <button class="btn" id="revealBtn">Reveal Mood 🔮</button>
+          <button class="btn" id="anotherBtn">Show Another 🔄</button>
+          <button class="sm" id="saveBtn">Save to Paw Manager 🐾</button>
+          <a class="sm" href="index.html">Back Home</a>
+        </div>
+
+        <div style="margin-top:12px;">
+          <nav>
+            <a href="index.html">Home</a> •
+            <a href="mood.html">Mood</a> •
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- right column (media) -->
+    <aside class="hero mood-hero">
+      <div class="media-card" id="mediaWrap">
+        <!-- injected image/video appears here -->
+        <img id="moodImg" src="images/placeholder-cat.jpg" alt="meme cat placeholder">
+      </div>
+
+      <div class="paw-row">
+        <div class="paw">🐾</div>
+        <div class="paw">😽</div>
+        <div class="paw">😹</div>
+      </div>
+      <small class="tip" id="caption">Tip: press Reveal Mood to get your cat form.</small>
+    </aside>
+
+    <footer>Made with ❤️ by Anu — The Official Cat Mood Portal</footer>
+  </main>
+
+  <script src="mood.js"></script>
+</body>
+</html>
